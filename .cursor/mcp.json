@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "totara": {
+      "type": "stdio",
+      "command": "/usr/local/bin/docker",
+      "args": [
+        "compose",
+        "-f",
+        "${workspaceFolder}/docker-compose.yml",
+        "run",
+        "-i",
+        "-T",
+        "--rm",
+        "totara-mcp",
+        "totara-mcp",
+        "--transport",
+        "stdio"
+      ]
+    }
+  }
+}

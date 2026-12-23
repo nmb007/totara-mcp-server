@@ -1,0 +1,11 @@
+# Never copy host-side envs or caches into the image
+.venv/
+venv/
+.git
+.pytest_cache
+.cursor
+.env
+**/__pycache__
+*.pyc
+.DS_Store
+

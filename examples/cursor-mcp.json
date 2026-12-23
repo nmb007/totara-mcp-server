@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "totara": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["totara-mcp", "--transport", "stdio"],
+      "env": {
+        "TOTARA_BASE_URL": "https://your-totara.example.com",
+        "TOTARA_CLIENT_ID": "your-client-id",
+        "TOTARA_CLIENT_SECRET": "your-client-secret"
+      }
+    }
+  }
+}

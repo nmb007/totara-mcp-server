@@ -1,0 +1,18 @@
+services:
+  totara-mcp:
+    build:
+      context: .
+      target: runtime
+    env_file:
+      - .env
+    stdin_open: true
+    tty: false
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+      - "demo-totara-txp.totara84.localhost:host-gateway"
+
+  test:
+    profiles: ["test"]
+    build:
+      context: .
+      target: test
